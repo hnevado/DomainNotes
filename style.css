@@ -1,0 +1,40 @@
+#miPostItExtension {
+  position: fixed;
+  top: 50px;
+  right: 50px;
+  width: 220px;
+  height: 220px;
+  background: #fff9c4;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 0;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+  z-index: 99999999999;
+  display: flex;
+  flex-direction: column;
+}
+
+.postit-header {
+  background: #fdd835;
+  padding: 4px;
+  text-align: right;
+  border-bottom: 1px solid #ccc;
+}
+
+#cerrarPostIt {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#miPostItExtension textarea {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  background: transparent;
+  resize: none;
+  outline: none;
+  font-family: sans-serif;
+  font-size: 14px;
+}
